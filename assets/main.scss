@@ -8,3 +8,13 @@ body, .post-content, .page-content, .post-title, .page-heading, h1, h2, h3, li, 
   word-break: keep-all;
   overflow-wrap: break-word;
 }
+
+/* 제목의 물음표·쌍점 뒤 부분은 작은 부제로 */
+.post-subtitle {
+  display: block;
+  font-size: 0.6em;
+  font-weight: 400;
+  color: #555;
+  margin-top: 8px;
+  line-height: 1.4;
+}
