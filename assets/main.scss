@@ -1,0 +1,10 @@
+---
+---
+
+@import "minima";
+
+/* 한글이 단어 중간에서 줄바꿈되지 않도록 */
+body, .post-content, .page-content, .post-title, .page-heading, h1, h2, h3, li, p, figcaption {
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
