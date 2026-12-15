@@ -74,7 +74,7 @@ MRI를 찍어 보니 크지는 않지만 디스크 탈출증이 왼쪽 5번 신�
 - [허리 통증 급성기, 운동보다 안정이 먼저인 이유](https://www.youtube.com/shorts/18bKXYlB7Nc)
 - [윗몸일으키기, 허리에 정말 안 좋을까?](https://www.youtube.com/shorts/P3_H48xmwxg)
 - [블랙디스크에 피해야 할 운동 2가지](https://www.youtube.com/shorts/mgj5ilS28FQ)
-- [유튜브 보고 허리 운동했더니 다리가 저려요 | 40대 실제 사례](https://www.youtube.com/shorts/Vcf9yHt2t1s)
+- [유튜브 보고 허리 운동했더니 다리가 저려요 \| 40대 실제 사례](https://www.youtube.com/shorts/Vcf9yHt2t1s)
 
 문의 · 예약 041.581.9999  
 마디손병원 척추센터
