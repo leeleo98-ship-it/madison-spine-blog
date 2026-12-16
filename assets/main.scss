@@ -44,7 +44,7 @@ a:hover { color: $accent; }
   .site-nav { position: static; float: right; border: 0; background: none; text-align: right; }
   .site-nav label[for="nav-trigger"] { display: none; }
   .site-nav input ~ .trigger, .site-nav .trigger { display: block; clear: none; padding: 0; }
-  .site-nav .page-link { display: inline; padding: 0; margin: 0; line-height: 54px; }
+  .site-nav .page-link { display: inline; padding: 0; margin: 0 0 0 16px; line-height: 54px; }
 }
 
 /* 글 제목 */
@@ -104,3 +104,17 @@ a:hover { color: $accent; }
 .site-footer .footer-name { font-weight: 700; color: #111; margin: 0 0 4px; }
 .site-footer p { margin: 0; }
 .site-footer a, .site-footer a:visited { color: $muted; }
+
+/* 주제별 글 페이지와 글 아래 같은 주제 글 */
+.topics-lead { color: #555; }
+.topics-nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 24px; }
+.topics-nav a { border: 1px solid #c9d3e0; border-radius: 999px; padding: 6px 14px; font-weight: 600; text-decoration: none; }
+.topics-nav a span { color: #888; font-weight: 400; margin-left: 4px; }
+.topic { margin-bottom: 28px; scroll-margin-top: 16px; }
+.topic-list { list-style: none; margin: 0; padding: 0; }
+.topic-list li { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid #eee; }
+.topic-date { flex: none; color: #888; font-size: 0.85em; }
+.related { margin-top: 40px; padding-top: 20px; border-top: 1px solid #e3e6ea; }
+.related-cat { color: #666; font-size: 0.9em; margin-bottom: 8px; }
+.related-title { font-weight: 700; margin-bottom: 6px; }
+.related ul { margin-left: 18px; }

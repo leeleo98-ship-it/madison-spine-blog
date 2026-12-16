@@ -27,6 +27,20 @@ layout: default
     {{ content }}
   </div>
 
+  {%- assign cat = page.categories | first -%}
+  {%- if cat -%}
+  <aside class="related">
+    <p class="related-cat">척추 이야기 · <a href="{{ '/topics/' | relative_url }}#{{ cat | slugify: 'raw' }}">{{ cat }}</a></p>
+    {%- assign others = site.categories[cat] | where_exp: "p", "p.url != page.url" -%}
+    {%- if others.size > 0 -%}
+    <p class="related-title">같은 주제의 다른 글</p>
+    <ul>
+      {%- for p in others limit: 5 -%}<li><a href="{{ p.url | relative_url }}">{{ p.title | escape }}</a></li>{%- endfor -%}
+    </ul>
+    {%- endif -%}
+  </aside>
+  {%- endif -%}
+
   {%- if site.disqus.shortname -%}
     {%- include disqus_comments.html -%}
   {%- endif -%}

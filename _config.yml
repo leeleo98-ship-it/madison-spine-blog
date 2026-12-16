@@ -12,6 +12,7 @@ permalink: /:year/:month/:title/
 date_format: "%Y년 %-m월 %-d일"
 show_excerpts: true
 header_pages:
+  - topics.md
   - about.md
 plugins:
   - jekyll-feed
