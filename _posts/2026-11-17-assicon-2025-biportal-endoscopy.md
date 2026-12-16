@@ -2,6 +2,7 @@
 layout: post
 title: "양방향척추내시경은 왜 구멍을 두 개 낼까요? 인도 척추외과학회 발표 이야기"
 description: "마디손병원 척추센터 이호진 원장의 인도 척추외과학회(ASSICON 2025) 발표 이야기. 양방향척추내시경이 구멍을 두 개 내는 이유와 어떤 경우에 하는지 설명합니다."
+image: /assets/images/assicon-2025-hall.jpg
 date: 2026-11-17 09:34:00 +0900
 categories: [학회 발표]
 tags: [학회발표, 양방향척추내시경, 척추관협착증, 내시경감압술, 허리협착증수술, ASSICON]

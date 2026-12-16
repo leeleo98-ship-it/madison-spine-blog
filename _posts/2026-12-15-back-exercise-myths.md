@@ -2,6 +2,7 @@
 layout: post
 title: "허리 운동, 이런 오해 조심하세요"
 description: "마디손병원 척추센터 이호진 원장이 허리 아플 때 피해야 할 운동 세 가지와 통증 시기에 따라 운동을 어떻게 해야 하는지 설명합니다."
+image: /assets/images/exercise-myths-acute.jpg
 date: 2026-12-15 09:00:00 +0900
 categories: [허리 운동]
 tags: [허리운동, 허리통증, 디스크성요통, 윗몸일으키기, 허리스트레칭, 블랙디스크]
