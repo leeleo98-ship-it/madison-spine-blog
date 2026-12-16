@@ -20,6 +20,8 @@ plugins:
 exclude:
   - CLAUDE.md
   - README.md
+webmaster_verifications:
+  google: "dt4CU3vEFIkTw7WGQ7kXhY_25swPkje6w0UIpgqCTvc"
 # 네이버 서치어드바이저 사이트 소유 확인 코드(원장님이 받아 주시면 따옴표 안에 넣음)
 naver_site_verification: ""
 defaults:
