@@ -27,6 +27,8 @@ layout: default
     {{ content }}
   </div>
 
+  {%- include talk-box.html -%}
+
   {%- assign cat = page.categories | first -%}
   {%- if cat -%}
   <aside class="related">

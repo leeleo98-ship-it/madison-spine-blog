@@ -26,6 +26,11 @@ webmaster_verifications:
   google: "dt4CU3vEFIkTw7WGQ7kXhY_25swPkje6w0UIpgqCTvc"
 # 네이버 서치어드바이저 사이트 소유 확인 코드(원장님이 받아 주시면 따옴표 안에 넣음)
 naver_site_verification: ""
+# 글 끝 소통 상자(_includes/talk-box.html)
+# 네이버 블로그 첫 화면. 글마다 머리말 naver_url이 있으면 그 글로 연결한다.
+naver_blog_url: "https://blog.naver.com/leeleo98"
+# 원장에게 질문 보내기(구글 설문지) 주소. 비어 있으면 질문 버튼이 나타나지 않는다.
+ask_form_url: ""
 defaults:
   - scope:
       path: ""
