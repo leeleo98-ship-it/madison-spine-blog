@@ -30,7 +30,7 @@ naver_site_verification: ""
 # 네이버 블로그 첫 화면. 글마다 머리말 naver_url이 있으면 그 글로 연결한다.
 naver_blog_url: "https://blog.naver.com/leeleo98"
 # 원장에게 질문 보내기(구글 설문지) 주소. 비어 있으면 질문 버튼이 나타나지 않는다.
-ask_form_url: ""
+ask_form_url: "https://docs.google.com/forms/d/e/1FAIpQLSeougJ3T0KNv8YfHCi4LV63znp0AlORS6hDNVRqJxN8pMnv-w/viewform"
 defaults:
   - scope:
       path: ""
