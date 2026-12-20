@@ -6,6 +6,7 @@ image: /assets/images/assicon-2025-hall.jpg
 date: 2026-11-17 09:34:00 +0900
 categories: [학회 발표]
 tags: [학회발표, 양방향척추내시경, 척추관협착증, 내시경감압술, 허리협착증수술, ASSICON]
+naver_url: "https://blog.naver.com/leeleo98/224523909520"
 ---
 
 "내시경 수술인데 왜 구멍을 두 개나 내나요?"

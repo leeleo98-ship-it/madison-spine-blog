@@ -6,6 +6,7 @@ image: /assets/images/sst-2025-podium.jpg
 date: 2026-12-02 14:57:00 +0900
 categories: [학회 발표]
 tags: [학회발표, 척추전방전위증, 척추관협착증, 양방향척추내시경, 내시경감압술, 태국척추학회]
+naver_url: "https://blog.naver.com/leeleo98/224523884269"
 ---
 
 "뼈가 밀렸다는데, 나사로 고정해야 하나요?"
