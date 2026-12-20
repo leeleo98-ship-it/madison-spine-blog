@@ -6,6 +6,7 @@ image: /assets/images/spine-j-2023-rct-first-page.jpg
 date: 2026-12-16 21:00:00 +0900
 categories: [나의 논문]
 tags: [나의논문, 허리디스크, 디스크수술, 양방향척추내시경, 현미경수술, 무작위대조연구]
+naver_url: "https://blog.naver.com/leeleo98/224523934267"
 ---
 
 "내시경으로 하는 게 더 좋은 거죠?"
