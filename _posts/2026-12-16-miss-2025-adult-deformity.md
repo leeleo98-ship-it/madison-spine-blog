@@ -6,6 +6,7 @@ image: /assets/images/miss-2025-podium.jpg
 date: 2026-12-16 22:20:00 +0900
 categories: [학회 발표]
 tags: [학회발표, 성인척추변형, 퇴행성측만증, 척추측만증, 양방향척추내시경, 최소침습척추수술]
+naver_url: "https://blog.naver.com/leeleo98/224524211685"
 ---
 
 "허리가 휘었다는데, 다 펴는 수술을 해야 하나요?"
