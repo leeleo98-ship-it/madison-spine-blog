@@ -6,6 +6,7 @@ image: /assets/images/black-disc-mri.jpg
 date: 2026-11-16 22:55:00 +0900
 categories: [척추 질환 바로 알기]
 tags: [블랙디스크, 허리통증, 추간판내장증, 디스크성요통, 허리디스크, 신경차단술]
+naver_url: "https://blog.naver.com/leeleo98/224523948680"
 ---
 
 "MRI에서 디스크가 까맣대요.  
