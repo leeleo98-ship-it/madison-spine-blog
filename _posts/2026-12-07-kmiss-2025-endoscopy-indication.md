@@ -6,6 +6,7 @@ image: /assets/images/kmiss-2025-indication.jpg
 date: 2026-12-07 10:53:00 +0900
 categories: [학회 발표]
 tags: [학회발표, 양방향척추내시경, 인접분절질환, 척추감염, 척추전방전위증, 최소침습척추수술]
+naver_url: "https://blog.naver.com/leeleo98/224523943083"
 ---
 
 "예전에 허리 수술을 받았는데, 이번에는 내시경으로 할 수 있나요?"
